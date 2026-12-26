@@ -1,13 +1,13 @@
-# Hi, I'm Akira 🌊
+# Hi, I'm Akira 
 
 I'm a software engineer who loves building and learning new things. 
 
 ---
 ## Some info:
 
--  ❄️ **Interested in:** Backend systems, Concurrent Networks, Distributed Systems, and AI applied to Health.
--  🖥️ **Working** as an intern at PWC.
--  ⛳️ **I'm currently learning Go :)**
+-   **Interested in:** Backend systems, Concurrent Networks, Distributed Systems, and AI applied to Health.
+-   **Working** as an intern at PWC.
+-   **I'm currently learning Go :)**
 ---
 
 ## Tech Stack
